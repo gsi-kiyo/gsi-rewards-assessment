@@ -1,0 +1,34 @@
+{
+  "name": "gsi-rewards-assessment",
+  "version": "1.0.0",
+  "description": "GSI Full Stack take-home — Reward Redemption Engine (Next.js + Payload + Postgres)",
+  "type": "module",
+  "engines": { "node": ">=18.20.2 || >=20.9.0" },
+  "scripts": {
+    "dev": "next dev",
+    "devsafe": "node -e \"fs.rmSync('.next',{recursive:true,force:true})\" && next dev",
+    "build": "next build",
+    "start": "next start",
+    "generate:types": "payload generate:types",
+    "seed": "tsx --env-file=.env src/seed.ts",
+    "mock": "node mock-fulfillment/server.mjs"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "3.85.1",
+    "@payloadcms/next": "3.85.1",
+    "@payloadcms/richtext-lexical": "3.85.1",
+    "graphql": "^16.9.0",
+    "next": "15.2.9",
+    "payload": "3.85.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "sharp": "0.34.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "19.1.0",
+    "@types/react-dom": "19.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "5.7.2"
+  }
+}
