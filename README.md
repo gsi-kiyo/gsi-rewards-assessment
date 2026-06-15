@@ -4,7 +4,7 @@ Welcome, and thanks for taking the time to do this. This exercise is a small but
 realistic slice of the work we actually do at GSI. We care far more about how you
 think and the decisions you make than about how many boxes you tick.
 
-You have **one week** from the day you receive this. Work at your own pace, on your
+You have **up to one week** from the day you receive this — but sooner is better, and finishing early counts in your favour rather than against you. Work at your own pace, on your
 own machine, using whatever tools you like — **AI assistants are allowed and
 encouraged.** When you are done you will **deploy to Vercel** and **present your
 solution to us in person**, so be ready to explain and defend every decision.
